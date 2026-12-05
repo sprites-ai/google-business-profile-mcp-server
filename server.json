@@ -3,7 +3,7 @@
   "name": "ai.sprites/google-business-profile",
   "title": "Google Business Profile by Sprites",
   "description": "Google Business Profile for AI agents: per-location performance, listing fixes and posts.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "websiteUrl": "https://www.sprites.ai/mcp/google-business-profile",
   "repository": {
     "url": "https://github.com/sprites-ai/google-business-profile-mcp-server",
@@ -22,6 +22,17 @@
     {
       "type": "streamable-http",
       "url": "https://mcp.sprites.ai/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/sprites-ai/google-business-profile-mcp-server/releases/download/v1.1.0/google-business-profile-mcp-server-1.1.0.mcpb",
+      "version": "1.1.0",
+      "fileSha256": "f9fd04ecbdd4d3ca715b3f9725bffb4f7fa71ac9c6460d08b1d48b51f1474e5a",
+      "transport": {
+        "type": "stdio"
+      }
     }
   ]
 }
