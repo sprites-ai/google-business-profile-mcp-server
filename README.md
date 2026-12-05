@@ -1,5 +1,7 @@
 # Google Business Profile MCP Server
 
+[![sprites-ai/google-business-profile-mcp-server MCP server](https://glama.ai/mcp/servers/sprites-ai/google-business-profile-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/sprites-ai/google-business-profile-mcp-server)
+
 The Sprites MCP server connects Google Business Profile to any MCP client, including multi-location accounts. Ask how a location is performing in local search, post an update, or fix the details that are costing you the map pack — with every change approved before it publishes.
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue) ![MCP: remote](https://img.shields.io/badge/MCP-remote-6E56CF) ![Transport: streamable HTTP](https://img.shields.io/badge/transport-streamable%20HTTP-informational) ![Auth: OAuth](https://img.shields.io/badge/auth-OAuth-success) ![Hosted by Sprites](https://img.shields.io/badge/hosted%20by-Sprites-111111)
@@ -68,6 +70,10 @@ As a client config (Claude Desktop `claude_desktop_config.json`, Cursor `mcp.jso
 
 **Claude Desktop bundle.** Download `google-business-profile-mcp-server-1.1.0.mcpb` from the
 [latest release](https://github.com/sprites-ai/google-business-profile-mcp-server/releases/latest) and double-click it to install.
+
+## Try it on Glama
+
+The [Glama listing](https://glama.ai/mcp/servers/sprites-ai/google-business-profile-mcp-server) shows every tool and its quality score, and lets you call the server from the browser in Glama's MCP Inspector before you install anything.
 
 ## Setup by client
 
